@@ -1,6 +1,6 @@
 # jeisan-kyllian-dramane
 
-Organisation de Jeisan, Kyllian et Dramane. Elle regroupe nos projets d'informatique réalisés en trio à CY Cergy Paris Université.
+Organisation de Jeisan, Kyllian et Dramane. Elle regroupe notre projet d'informatique réalisé en trio à CY Cergy Paris Université.
 
 ## Équipe
 
@@ -8,7 +8,7 @@ Organisation de Jeisan, Kyllian et Dramane. Elle regroupe nos projets d'informat
 - Dramane Doucoure
 - Kyllian Luce--Guédon
 
-## Projets
+## Projet
 
 | Projet | Description | Technologies |
 |---|---|---|
